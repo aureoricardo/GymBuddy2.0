@@ -63,7 +63,7 @@ gem 'guard-livereload', require: false
 end
 
 
-gem 'view_component', '~> 2.0'
+gem 'view_component', '~> 4.25'
 
 
 
